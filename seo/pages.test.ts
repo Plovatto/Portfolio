@@ -40,6 +40,20 @@ describe('renderPage', () => {
     expect(content(doc, 'meta[property="og:locale:alternate"]')).toBe('pt_BR')
   })
 
+  it('shares the preview image drawn in each page language', () => {
+    for (const language of ['pt', 'en'] as const) {
+      const { doc } = parse(language)
+      expect(content(doc, 'meta[property="og:image"]')).toBe(
+        `https://plovatto.dev/og-${language}.jpg`,
+      )
+      expect(content(doc, 'meta[property="og:image:width"]')).toBe('1280')
+      expect(content(doc, 'meta[property="og:image:height"]')).toBe('640')
+      expect(structuredData(language, translation(language))['@graph'][1]).toMatchObject({
+        image: `https://plovatto.dev/og-${language}.jpg`,
+      })
+    }
+  })
+
   it('links both languages to each other with hreflang on every page', () => {
     for (const language of ['pt', 'en'] as const) {
       const { doc } = parse(language)
