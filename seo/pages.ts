@@ -7,7 +7,7 @@ import type { Project } from '../src/constants/projects.ts'
 import { LANGUAGE_STORAGE_KEY } from '../src/lib/languageStorage.ts'
 
 export const SITE_URL = 'https://plovatto.dev'
-const SHARE_IMAGE = `${SITE_URL}/og.jpg`
+const SHARE_IMAGE_SIZE = { width: 1280, height: 640 }
 const KNOWS_ABOUT = ['React', 'JavaScript', 'TypeScript', 'Node.js', 'Express', 'MySQL', 'SQL']
 const [firstName, ...surnames] = PROFILE.fullName.split(' ')
 const lastName = surnames.join(' ')
@@ -18,11 +18,12 @@ interface PageLocale {
   path: string
   htmlLang: string
   ogLocale: string
+  shareImage: string
 }
 
 export const PAGES: Record<PageLanguage, PageLocale> = {
-  pt: { path: '/', htmlLang: 'pt-BR', ogLocale: 'pt_BR' },
-  en: { path: '/en/', htmlLang: 'en', ogLocale: 'en_US' },
+  pt: { path: '/', htmlLang: 'pt-BR', ogLocale: 'pt_BR', shareImage: `${SITE_URL}/og-pt.jpg` },
+  en: { path: '/en/', htmlLang: 'en', ogLocale: 'en_US', shareImage: `${SITE_URL}/og-en.jpg` },
 }
 
 interface Commit {
@@ -89,7 +90,7 @@ export function structuredData(language: PageLanguage, t: Translation) {
         description: t.meta.description,
         email: `mailto:${PROFILE.email}`,
         url: `${SITE_URL}/`,
-        image: SHARE_IMAGE,
+        image: PAGES[language].shareImage,
         address: { '@type': 'PostalAddress', addressCountry: 'BR' },
         worksFor: { '@type': 'Organization', name: commits.fullStack.org },
         alumniOf: [commits.degree.org, commits.technical.org].map((name) => ({
@@ -164,10 +165,10 @@ export function renderHead(language: PageLanguage, t: Translation, base = '/'): 
     meta('property', 'og:title', t.meta.title),
     meta('property', 'og:description', t.meta.shareDescription),
     meta('property', 'og:url', url),
-    meta('property', 'og:image', SHARE_IMAGE),
+    meta('property', 'og:image', PAGES[language].shareImage),
     meta('property', 'og:image:type', 'image/jpeg'),
-    meta('property', 'og:image:width', '1200'),
-    meta('property', 'og:image:height', '630'),
+    meta('property', 'og:image:width', String(SHARE_IMAGE_SIZE.width)),
+    meta('property', 'og:image:height', String(SHARE_IMAGE_SIZE.height)),
     meta('property', 'og:image:alt', t.meta.shareImageAlt),
     meta('property', 'profile:first_name', firstName),
     meta('property', 'profile:last_name', lastName),
