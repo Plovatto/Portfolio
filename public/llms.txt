@@ -14,6 +14,7 @@ Pandora Becker Lovatto is a full stack developer based in Brazil, working as a c
 ## Projects
 
 - [SparkChat](https://github.com/Plovatto/SparkChat): real-time chat with end-to-end encryption in the browser, rooms, groups, voice messages, link previews and an AI assistant. React, TypeScript, libsodium, Socket.IO, Node.js, Express, Turso, Cloudflare R2.
+- [Saúde+](https://github.com/Plovatto/SaudeMais): web app for booking medical appointments and exams, with one login and three profiles (patient, doctor and administrator), light and dark themes and an AI assistant. React, TypeScript, Tailwind, TanStack Query, Zod, Node.js, Express, Drizzle, PostgreSQL.
 - [PetLand](https://github.com/Plovatto/PetLand): landing page for a fictional pet shop built as an interaction showcase, in Portuguese and English. React, TypeScript, Tailwind, Motion, i18next, EmailJS.
 - [Portfolio](https://github.com/Plovatto/Portfolio): this site, a living circuit board inside a code editor interface. React, TypeScript, Vite, Cloudflare Workers.
 

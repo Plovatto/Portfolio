@@ -65,6 +65,7 @@ export function commandOutput(name: TerminalCommand, t: TFunction): Segment[] {
       return [
         ...aligned([
           [key('sparkchat'), t('terminal.projects.sparkchat')],
+          [key('saudemais'), t('terminal.projects.saudemais')],
           [key('petland'), t('terminal.projects.petland')],
         ]),
         { text: '\n\n' },

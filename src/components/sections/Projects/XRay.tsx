@@ -9,7 +9,6 @@ const imageUrl = (image: ProjectImage, width: number) =>
 interface XRayProps {
   image: ProjectImage
   alt: string
-  crop?: boolean
   schematic: Schematic
   label: (key: string) => string
   note: readonly string[]
@@ -58,7 +57,7 @@ function toggleOnTap(e: PointerEvent<HTMLDivElement>) {
   el.classList.toggle('is-revealed')
 }
 
-export function XRay({ image, alt, crop, schematic, label, note, style }: XRayProps) {
+export function XRay({ image, alt, schematic, label, note, style }: XRayProps) {
   const svgRef = useRef<SVGSVGElement>(null)
   const labels = schematic.nodes.map((node) => `${label(node.label)}|${label(node.detail)}`).join()
 
@@ -70,7 +69,7 @@ export function XRay({ image, alt, crop, schematic, label, note, style }: XRayPr
 
   return (
     <div
-      className={`xray rv-scan ${crop ? 'is-cropped' : ''}`}
+      className="xray rv-scan"
       style={style}
       onPointerMove={moveLens}
       onPointerLeave={hideLens}

@@ -82,6 +82,7 @@
     },
     "projects": {
       "sparkchat": "chat em tempo real com E2E",
+      "saudemais": "agenda de consultas e exames",
       "petland": "landing page animada, PT e EN",
       "opening": "abrindo projetos.tsx..."
     },
@@ -110,7 +111,7 @@
     "server": "Servidor",
     "sparkchat": {
       "description": "Um chat em tempo real em que nem o servidor consegue ler as conversas: mensagens e anexos são criptografados de ponta a ponta direto no navegador. Salas, grupos, áudios, prévias de links e o SparkAI, um assistente que responde dentro da conversa.",
-      "imageAlt": "Tela do SparkChat no computador",
+      "imageAlt": "Telas do SparkChat no celular: lista de conversas, chamada de voz e etapas da criptografia",
       "links": {
         "app": "Abrir o app",
         "client": "Código do cliente",
@@ -130,9 +131,31 @@
         "note": ["E2E: a chave nunca", "sai do navegador"]
       }
     },
+    "saudemais": {
+      "description": "Um app para marcar consultas e exames, com um login e três perfis: pacientes agendam e veem os resultados, médicos confirmam e organizam o dia e a administração acompanha a clínica. Tema claro e escuro, português e inglês e um assistente que prepara agendamentos para você confirmar.",
+      "imageAlt": "Telas do Saúde+ no celular: agendamentos, minha saúde, notificações e a agenda do médico",
+      "links": {
+        "app": "Abrir o app",
+        "client": "Código do cliente",
+        "api": "Código da API"
+      },
+      "schematic": {
+        "client": "Cliente",
+        "clientDetail": "React + Query",
+        "api": "API",
+        "apiDetail": "Express + Zod",
+        "assistant": "Assistente",
+        "assistantDetail": "Gemini",
+        "database": "PostgreSQL",
+        "databaseDetail": "Drizzle ORM",
+        "files": "Storage",
+        "filesDetail": "imagens de exames",
+        "note": ["Um login,", "três perfis"]
+      }
+    },
     "petland": {
       "description": "Landing page de um petshop fictício pensada como vitrine de interação: animações no scroll, carrossel, versões em português e inglês e um formulário de contato que envia de verdade, publicada automaticamente a cada atualização.",
-      "imageAlt": "Topo da landing page PetLand",
+      "imageAlt": "Landing page PetLand no celular: abertura, quem somos e formulário de contato",
       "links": {
         "site": "Abrir o site",
         "code": "Ver o código"

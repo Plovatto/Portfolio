@@ -82,6 +82,7 @@
     },
     "projects": {
       "sparkchat": "real-time chat with E2E",
+      "saudemais": "appointment and exam booking",
       "petland": "animated landing page, PT and EN",
       "opening": "opening projects.tsx..."
     },
@@ -110,7 +111,7 @@
     "server": "Server",
     "sparkchat": {
       "description": "A real-time chat where not even the server can read the conversation: messages and attachments are end-to-end encrypted right in the browser. Rooms, groups, voice messages, link previews and SparkAI, an assistant that answers inside the chat.",
-      "imageAlt": "SparkChat on a desktop screen",
+      "imageAlt": "SparkChat screens on phones: chat list, voice call and encryption steps",
       "links": {
         "app": "Open the app",
         "client": "Client code",
@@ -130,9 +131,31 @@
         "note": ["E2E: the key never", "leaves the browser"]
       }
     },
+    "saudemais": {
+      "description": "An app for booking medical appointments and exams, with one login and three profiles: patients book and see their results, doctors confirm and organize their day, and administrators run the clinic. Light and dark themes, Portuguese and English, and an assistant that prepares bookings for you to confirm.",
+      "imageAlt": "Saúde+ screens on phones: bookings, my health, notifications and the doctor's schedule",
+      "links": {
+        "app": "Open the app",
+        "client": "Client code",
+        "api": "API code"
+      },
+      "schematic": {
+        "client": "Client",
+        "clientDetail": "React + Query",
+        "api": "API",
+        "apiDetail": "Express + Zod",
+        "assistant": "Assistant",
+        "assistantDetail": "Gemini",
+        "database": "PostgreSQL",
+        "databaseDetail": "Drizzle ORM",
+        "files": "Storage",
+        "filesDetail": "exam images",
+        "note": ["One login,", "three profiles"]
+      }
+    },
     "petland": {
       "description": "A landing page for a fictional pet shop, built as an interaction showcase: scroll animations, a carousel, Portuguese and English versions and a contact form that actually sends, deployed automatically on every update.",
-      "imageAlt": "Top of the PetLand landing page",
+      "imageAlt": "PetLand landing page on phones: hero, about us and contact form",
       "links": {
         "site": "Open the site",
         "code": "View the code"
