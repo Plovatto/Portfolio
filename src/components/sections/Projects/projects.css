@@ -56,6 +56,7 @@
 .project-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.9rem;
   margin-top: auto;
   font-size: 0.875rem;
@@ -167,16 +168,6 @@
   display: block;
   width: 100%;
   height: auto;
-}
-
-.xray.is-cropped {
-  aspect-ratio: 2 / 1;
-}
-
-.xray.is-cropped img {
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
 }
 
 .xray-schematic {

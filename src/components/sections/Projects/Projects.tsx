@@ -12,7 +12,7 @@ function NextProjectSlot() {
   const ref = useReveal<HTMLElement>()
 
   return (
-    <Chip ref={ref} as="article" refdes="U4" className="project project-wide project-slot rv-fade">
+    <Chip ref={ref} as="article" refdes="U6" className="project project-wide project-slot rv-fade">
       <div className="socket rv" style={{ '--i': 0 } as CSSProperties} aria-hidden="true">
         <span />
       </div>

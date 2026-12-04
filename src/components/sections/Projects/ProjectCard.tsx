@@ -89,7 +89,6 @@ export function ProjectCard({ project }: { project: Project }) {
       <XRay
         image={project.image}
         alt={t(key('imageAlt'))}
-        crop={project.cropImage}
         schematic={project.schematic}
         label={(label) => t(key(`schematic.${label}`))}
         note={t(key('schematic.note'), { returnObjects: true }) as string[]}
