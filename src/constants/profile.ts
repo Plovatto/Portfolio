@@ -6,6 +6,9 @@ export const PROFILE = {
   email: 'pandora@plovatto.dev',
   github: 'https://github.com/Plovatto',
   linkedin: 'https://www.linkedin.com/in/pandora-becker-lovatto-877169290',
-  resume: 'pandora-becker-lovatto-curriculo.pdf',
+  resume: {
+    pt: 'pandora-becker-lovatto-curriculo.pdf',
+    en: 'pandora-becker-lovatto-resume.pdf',
+  },
   headlineStack: ['React', 'Node.js', 'TypeScript', 'MySQL'],
 } as const

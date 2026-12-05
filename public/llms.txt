@@ -25,4 +25,5 @@ Pandora Becker Lovatto is a full stack developer based in Brazil, working as a c
 - [E-mail](mailto:pandora@plovatto.dev)
 - [GitHub](https://github.com/Plovatto)
 - [LinkedIn](https://www.linkedin.com/in/pandora-becker-lovatto-877169290)
-- [Résumé (PDF)](https://plovatto.dev/pandora-becker-lovatto-curriculo.pdf)
+- [Résumé (PDF, English)](https://plovatto.dev/pandora-becker-lovatto-resume.pdf)
+- [Currículo (PDF, Português)](https://plovatto.dev/pandora-becker-lovatto-curriculo.pdf)

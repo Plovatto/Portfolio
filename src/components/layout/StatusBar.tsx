@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { SectionId } from '../../constants/navigation'
 import { PROFILE } from '../../constants/profile'
+import { currentLanguage } from '../../i18n'
 import { track } from '../../lib/analytics'
 import { Icon } from '../ui/Icon'
 
@@ -11,6 +12,7 @@ interface StatusBarProps {
 
 export function StatusBar({ active, build }: StatusBarProps) {
   const { t } = useTranslation()
+  const resume = PROFILE.resume[currentLanguage()]
 
   return (
     <footer className="status-bar" aria-label={t('statusBar.label')}>
@@ -22,8 +24,8 @@ export function StatusBar({ active, build }: StatusBarProps) {
       <span className="hide-sm">{t(`nav.files.${active}`)}</span>
       <a
         className="status-resume"
-        href={`${import.meta.env.BASE_URL}${PROFILE.resume}`}
-        download
+        href={`${import.meta.env.BASE_URL}${resume}`}
+        download={resume}
         onClick={() => track('resume_download')}
         aria-label={t('statusBar.resumeLabel')}
       >
