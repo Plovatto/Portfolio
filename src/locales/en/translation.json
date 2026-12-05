@@ -34,8 +34,8 @@
     "writing": "⟳ writing {{file}}",
     "compiling": "⟳ compiling",
     "ready": "✓ ready in {{ms}} ms",
-    "resume": "Résumé (PT)",
-    "resumeLabel": "Download résumé, PDF in Portuguese"
+    "resume": "Download résumé",
+    "resumeLabel": "Download résumé as PDF"
   },
   "hero": {
     "role": "Full stack developer",
